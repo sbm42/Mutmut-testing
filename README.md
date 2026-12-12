@@ -1,4 +1,4 @@
-# Mutation Testing Showcase: mutmut × TheAlgorithms/Python
+# Mutation Testing Showcase: mutmut and TheAlgorithms/Python
 
 This repository contains a complete mutation-testing showcase for five pure-Python modules
 from [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python), using
