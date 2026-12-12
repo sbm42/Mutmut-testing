@@ -1,0 +1,12 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_11: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -36,7 +36,7 @@
+         # slow will always be defined,
+         # adding this check to resolve mypy static check
+         second = slow.next_node
+-        slow.next_node = None  # Don't forget here! But forget still works!
++        slow.next_node = ""  # Don't forget here! But forget still works!
+     # reverse the second part
+     node: ListNode | None = None
+     while second:

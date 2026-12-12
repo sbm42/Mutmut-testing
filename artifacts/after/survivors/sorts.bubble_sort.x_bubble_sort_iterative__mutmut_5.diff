@@ -1,0 +1,12 @@
+# sorts.bubble_sort.x_bubble_sort_iterative__mutmut_5: survived
+--- sorts/bubble_sort.py
++++ sorts/bubble_sort.py
+@@ -62,7 +62,7 @@
+     """
+     length = len(collection)
+     for i in reversed(range(length)):
+-        swapped = False
++        swapped = True
+         for j in range(i):
+             if collection[j + 1] < collection[j]:
+                 swapped = True

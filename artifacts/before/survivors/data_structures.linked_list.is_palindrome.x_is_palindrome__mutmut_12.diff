@@ -1,0 +1,12 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_12: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -38,7 +38,7 @@
+         second = slow.next_node
+         slow.next_node = None  # Don't forget here! But forget still works!
+     # reverse the second part
+-    node: ListNode | None = None
++    node: ListNode | None = ""
+     while second:
+         nxt = second.next_node
+         second.next_node = node

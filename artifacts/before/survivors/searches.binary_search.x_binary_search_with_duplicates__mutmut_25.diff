@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search_with_duplicates__mutmut_25: timeout
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -56,7 +56,7 @@
+         """
+         left = 0
+         right = len(sorted_collection)
+-        while left < right:
++        while left <= right:
+             midpoint = left + (right - left) // 2
+             current_item = sorted_collection[midpoint]
+             if current_item <= item:

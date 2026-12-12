@@ -1,0 +1,17 @@
+Applying surviving mutant: data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_14
+
+Running the original test suite against the mutated source:
+........................................................................ [ 14%]
+........................................................................ [ 29%]
+........................................................................ [ 44%]
+........................................................................ [ 59%]
+........................................................................ [ 74%]
+........................................................................ [ 88%]
+......................................................                   [100%]
+============================= slowest 10 durations =============================
+
+(10 durations < 0.005s hidden.  Use -vv to show these durations.)
+486 passed in 0.24s
+
+Result: tests pass, so the mutant survives and the bug is invisible to the original tests.
+Source restored from git.

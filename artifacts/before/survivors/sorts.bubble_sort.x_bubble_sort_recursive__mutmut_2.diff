@@ -1,0 +1,12 @@
+# sorts.bubble_sort.x_bubble_sort_recursive__mutmut_2: survived
+--- sorts/bubble_sort.py
++++ sorts/bubble_sort.py
+@@ -57,7 +57,7 @@
+     TypeError: '<' not supported between instances of 'str' and 'int'
+     """
+     length = len(collection)
+-    swapped = False
++    swapped = None
+     for i in range(length - 1):
+         if collection[i + 1] < collection[i]:
+             collection[i], collection[i + 1] = collection[i + 1], collection[i]

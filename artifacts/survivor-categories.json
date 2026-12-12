@@ -1,0 +1,47 @@
+[
+  {
+    "category": "Error-message-only changes",
+    "count": 15,
+    "note": "ValueError text changes; exception type and control flow stay the same."
+  },
+  {
+    "category": "Midpoint //2 -> //3",
+    "count": 6,
+    "note": "Binary search still converges; behaviour-preserving split change."
+  },
+  {
+    "category": "Leftmost comparison < -> <=",
+    "count": 2,
+    "note": "No observable change for the tested leftmost-search contract."
+  },
+  {
+    "category": "upper_bound starts at 1",
+    "count": 1,
+    "note": "The public result is still decided by the lower-bound result."
+  },
+  {
+    "category": "prime_check equivalent branches/range",
+    "count": 4,
+    "note": "<=2, <3, omitted range step, and a wider stop preserve correctness."
+  },
+  {
+    "category": "factorial loop starts at 2",
+    "count": 1,
+    "note": "Multiplying by 1 is a no-op; equivalent."
+  },
+  {
+    "category": "Bubble-sort bookkeeping",
+    "count": 3,
+    "note": "swapped=None is falsy; swapped=True only disables the early exit."
+  },
+  {
+    "category": "is_palindrome pointer/type variants",
+    "count": 6,
+    "note": "Brute force over lists of length 0..7 over {1,2,3} found no behavioural change."
+  },
+  {
+    "category": "exponential_search equivalence/performance",
+    "count": 7,
+    "note": "Brute force over sorted subsets of 0..7 and items -1..9 found no mismatch."
+  }
+]

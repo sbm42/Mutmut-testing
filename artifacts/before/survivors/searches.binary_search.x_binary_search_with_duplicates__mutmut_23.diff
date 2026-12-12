@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search_with_duplicates__mutmut_23: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -54,7 +54,7 @@
+         :param item: The item to find the upper bound for.
+         :return: The index where the item can be inserted after all existing instances.
+         """
+-        left = 0
++        left = 1
+         right = len(sorted_collection)
+         while left < right:
+             midpoint = left + (right - left) // 2

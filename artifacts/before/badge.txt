@@ -1,0 +1,1 @@
+Saved mutation badge to ../artifacts/before/mutation-badge.json

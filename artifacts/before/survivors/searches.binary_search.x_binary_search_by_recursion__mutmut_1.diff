@@ -1,0 +1,10 @@
+# searches.binary_search.x_binary_search_by_recursion__mutmut_1: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -1,5 +1,5 @@
+ def binary_search_by_recursion(
+-    sorted_collection: list[int], item: int, left: int = 0, right: int = -1
++    sorted_collection: list[int], item: int, left: int = 1, right: int = -1
+ ) -> int:
+     """Pure implementation of a binary search algorithm in Python by recursion
+ 

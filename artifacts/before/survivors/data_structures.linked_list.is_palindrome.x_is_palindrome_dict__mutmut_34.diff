@@ -1,0 +1,12 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome_dict__mutmut_34: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -50,7 +50,7 @@
+         else:
+             for step, i in enumerate(range(len(v))):
+                 if v[i] + v[len(v) - 1 - step] != checksum:
+-                    return False
++                    return True
+         if middle > 1:
+             return False
+     return True

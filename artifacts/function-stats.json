@@ -1,0 +1,172 @@
+[
+  {
+    "module": "searches/binary_search.py",
+    "function": "exponential_search",
+    "total": 36,
+    "killed": 25,
+    "survived": 10,
+    "timeout": 1,
+    "other": 0,
+    "score": 72.2
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "binary_search_with_duplicates",
+    "total": 54,
+    "killed": 44,
+    "survived": 6,
+    "timeout": 4,
+    "other": 0,
+    "score": 88.9
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "binary_search_by_recursion",
+    "total": 51,
+    "killed": 46,
+    "survived": 5,
+    "timeout": 0,
+    "other": 0,
+    "score": 90.2
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "binary_search",
+    "total": 33,
+    "killed": 25,
+    "survived": 5,
+    "timeout": 3,
+    "other": 0,
+    "score": 84.8
+  },
+  {
+    "module": "maths/prime_check.py",
+    "function": "is_prime",
+    "total": 49,
+    "killed": 45,
+    "survived": 4,
+    "timeout": 0,
+    "other": 0,
+    "score": 91.8
+  },
+  {
+    "module": "data_structures/linked_list/is_palindrome.py",
+    "function": "is_palindrome",
+    "total": 22,
+    "killed": 19,
+    "survived": 3,
+    "timeout": 0,
+    "other": 0,
+    "score": 86.4
+  },
+  {
+    "module": "data_structures/linked_list/is_palindrome.py",
+    "function": "is_palindrome_stack",
+    "total": 20,
+    "killed": 17,
+    "survived": 3,
+    "timeout": 0,
+    "other": 0,
+    "score": 85.0
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "binary_search_std_lib",
+    "total": 16,
+    "killed": 13,
+    "survived": 3,
+    "timeout": 0,
+    "other": 0,
+    "score": 81.2
+  },
+  {
+    "module": "sorts/bubble_sort.py",
+    "function": "bubble_sort_iterative",
+    "total": 18,
+    "killed": 16,
+    "survived": 2,
+    "timeout": 0,
+    "other": 0,
+    "score": 88.9
+  },
+  {
+    "module": "maths/factorial.py",
+    "function": "factorial",
+    "total": 21,
+    "killed": 20,
+    "survived": 1,
+    "timeout": 0,
+    "other": 0,
+    "score": 95.2
+  },
+  {
+    "module": "sorts/bubble_sort.py",
+    "function": "bubble_sort_recursive",
+    "total": 20,
+    "killed": 19,
+    "survived": 1,
+    "timeout": 0,
+    "other": 0,
+    "score": 95.0
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "bisect_left",
+    "total": 15,
+    "killed": 13,
+    "survived": 1,
+    "timeout": 1,
+    "other": 0,
+    "score": 93.3
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "bisect_right",
+    "total": 15,
+    "killed": 13,
+    "survived": 1,
+    "timeout": 1,
+    "other": 0,
+    "score": 93.3
+  },
+  {
+    "module": "data_structures/linked_list/is_palindrome.py",
+    "function": "is_palindrome_dict",
+    "total": 38,
+    "killed": 38,
+    "survived": 0,
+    "timeout": 0,
+    "other": 0,
+    "score": 100.0
+  },
+  {
+    "module": "maths/factorial.py",
+    "function": "factorial_recursive",
+    "total": 19,
+    "killed": 19,
+    "survived": 0,
+    "timeout": 0,
+    "other": 0,
+    "score": 100.0
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "insort_left",
+    "total": 13,
+    "killed": 13,
+    "survived": 0,
+    "timeout": 0,
+    "other": 0,
+    "score": 100.0
+  },
+  {
+    "module": "searches/binary_search.py",
+    "function": "insort_right",
+    "total": 13,
+    "killed": 13,
+    "survived": 0,
+    "timeout": 0,
+    "other": 0,
+    "score": 100.0
+  }
+]

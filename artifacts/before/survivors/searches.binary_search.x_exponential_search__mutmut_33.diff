@@ -1,0 +1,13 @@
+# searches.binary_search.x_exponential_search__mutmut_33: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -30,8 +30,7 @@
+     left = bound // 2
+     right = min(bound, len(sorted_collection) - 1)
+     last_result = binary_search_by_recursion(
+-        sorted_collection=sorted_collection, item=item, left=left, right=right
+-    )
++        sorted_collection=sorted_collection, item=item, left=left, )
+     if last_result is None:
+         return -1
+     return last_result

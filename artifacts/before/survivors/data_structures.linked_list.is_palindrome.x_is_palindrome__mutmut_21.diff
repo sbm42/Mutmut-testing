@@ -1,0 +1,10 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_21: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -50,5 +50,5 @@
+         if node.val != head.val:
+             return False
+         node = node.next_node
+-        head = head.next_node
++        head = None
+     return True

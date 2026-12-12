@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search_by_recursion__mutmut_11: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -30,7 +30,7 @@
+     if right < 0:
+         right = len(sorted_collection) - 1
+     if list(sorted_collection) != sorted(sorted_collection):
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("XXsorted_collection must be sorted in ascending orderXX")
+ 
+     # Helper function for the binary search
+     def _binary_search_recursive(left_idx: int, right_idx: int) -> int:

@@ -1,0 +1,12 @@
+# maths.prime_check.x_is_prime__mutmut_35: survived
+--- maths/prime_check.py
++++ maths/prime_check.py
+@@ -43,7 +43,7 @@
+         return False
+ 
+     # All primes number are in format of 6k +/- 1
+-    for i in range(5, int(math.sqrt(number) + 1), 6):
++    for i in range(5, int(math.sqrt(number) - 1), 6):
+         if number % i == 0 or number % (i + 2) == 0:
+             return False
+     return True

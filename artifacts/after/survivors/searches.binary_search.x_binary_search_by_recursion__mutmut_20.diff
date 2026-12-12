@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search_by_recursion__mutmut_20: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -37,7 +37,7 @@
+         if right_idx < left_idx:
+             return -1
+ 
+-        midpoint = left_idx + (right_idx - left_idx) // 2
++        midpoint = left_idx + (right_idx - left_idx) // 3
+         current_item = sorted_collection[midpoint]
+ 
+         if current_item == item:

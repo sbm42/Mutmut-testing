@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search__mutmut_25: timeout
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -37,7 +37,7 @@
+             result = (
+                 midpoint  # Found the item, but continue to find leftmost occurrence
+             )
+-            right = midpoint - 1  # Look for more occurrences on the left
++            right = midpoint + 1  # Look for more occurrences on the left
+         elif item < current_item:
+             right = midpoint - 1
+         else:

@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search_by_recursion__mutmut_35: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -45,7 +45,7 @@
+             # First, recursively find any occurrence to the left
+             leftmost = _binary_search_recursive(left_idx, midpoint - 1)
+             return leftmost if leftmost != -1 else midpoint
+-        elif item < current_item:
++        elif item <= current_item:
+             return _binary_search_recursive(left_idx, midpoint - 1)
+         else:
+             return _binary_search_recursive(midpoint + 1, right_idx)

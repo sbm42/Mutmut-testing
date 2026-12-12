@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search__mutmut_20: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -31,7 +31,7 @@
+     result = -1
+ 
+     while left <= right:
+-        midpoint = left + (right - left) // 2
++        midpoint = left + (right - left) // 3
+         current_item = sorted_collection[midpoint]
+         if current_item == item:
+             result = (

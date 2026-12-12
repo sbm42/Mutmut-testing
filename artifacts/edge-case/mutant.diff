@@ -1,0 +1,12 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_14: killed
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -41,7 +41,7 @@
+     node: ListNode | None = None
+     while second:
+         nxt = second.next_node
+-        second.next_node = node
++        second.next_node = None
+         node = second
+         second = nxt
+     # compare two parts

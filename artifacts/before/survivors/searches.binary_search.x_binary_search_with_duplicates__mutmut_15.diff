@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search_with_duplicates__mutmut_15: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -38,7 +38,7 @@
+         left = 0
+         right = len(sorted_collection)
+         while left < right:
+-            midpoint = left + (right - left) // 2
++            midpoint = left + (right - left) // 3
+             current_item = sorted_collection[midpoint]
+             if current_item < item:
+                 left = midpoint + 1

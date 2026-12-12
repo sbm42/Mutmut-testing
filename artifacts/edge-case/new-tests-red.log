@@ -1,0 +1,19 @@
+......F                                                                  [100%]
+=================================== FAILURES ===================================
+_____________ test_linked_list_palindrome_rejects_false_positives ______________
+
+    def test_linked_list_palindrome_rejects_false_positives() -> None:
+        head = ListNode(1, ListNode(2, ListNode(3, ListNode(1))))
+>       assert not is_palindrome(head)
+E       assert not True
+E        +  where True = is_palindrome(ListNode(val=1, next_node=ListNode(val=2, next_node=None)))
+
+head       = ListNode(val=1, next_node=ListNode(val=2, next_node=None))
+
+tests/test_mutation_gaps.py:68: AssertionError
+============================= slowest 10 durations =============================
+
+(10 durations < 0.005s hidden.  Use -vv to show these durations.)
+=========================== short test summary info ============================
+FAILED tests/test_mutation_gaps.py::test_linked_list_palindrome_rejects_false_positives
+1 failed, 6 passed in 0.02s

@@ -1,0 +1,12 @@
+# searches.binary_search.x_bisect_left__mutmut_10: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -37,7 +37,7 @@
+         hi = len(sorted_collection)
+ 
+     while lo < hi:
+-        mid = lo + (hi - lo) // 2
++        mid = lo + (hi - lo) // 3
+         if sorted_collection[mid] < item:
+             lo = mid + 1
+         else:

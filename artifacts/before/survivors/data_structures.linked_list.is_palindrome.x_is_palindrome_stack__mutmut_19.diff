@@ -1,0 +1,11 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome_stack__mutmut_19: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -49,6 +49,6 @@
+         while stack and cur:
+             if stack.pop() != cur.val:
+                 return False
+-            cur = cur.next_node
++            cur = None
+ 
+     return True

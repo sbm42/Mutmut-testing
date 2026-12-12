@@ -1,0 +1,10 @@
+# searches.binary_search.x_binary_search__mutmut_32: timeout
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -41,5 +41,5 @@
+         elif item < current_item:
+             right = midpoint - 1
+         else:
+-            left = midpoint + 1
++            left = midpoint - 1
+     return result

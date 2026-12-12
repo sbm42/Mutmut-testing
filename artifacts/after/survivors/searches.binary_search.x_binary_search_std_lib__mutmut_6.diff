@@ -1,0 +1,12 @@
+# searches.binary_search.x_binary_search_std_lib__mutmut_6: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -19,7 +19,7 @@
+     -1
+     """
+     if list(sorted_collection) != sorted(sorted_collection):
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("SORTED_COLLECTION MUST BE SORTED IN ASCENDING ORDER")
+     index = bisect.bisect_left(sorted_collection, item)
+     if index != len(sorted_collection) and sorted_collection[index] == item:
+         return index

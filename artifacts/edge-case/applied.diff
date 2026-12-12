@@ -1,0 +1,13 @@
+diff --git a/data_structures/linked_list/is_palindrome.py b/data_structures/linked_list/is_palindrome.py
+index da788e3..44b9be3 100644
+--- a/data_structures/linked_list/is_palindrome.py
++++ b/data_structures/linked_list/is_palindrome.py
+@@ -52,7 +52,7 @@ def is_palindrome(head: ListNode | None) -> bool:
+     node: ListNode | None = None
+     while second:
+         nxt = second.next_node
+-        second.next_node = node
++        second.next_node = None
+         node = second
+         second = nxt
+     # compare two parts

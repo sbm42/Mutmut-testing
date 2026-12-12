@@ -1,0 +1,10 @@
+# searches.binary_search.x_insort_right__mutmut_1: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -1,5 +1,5 @@
+ def insort_right(
+-    sorted_collection: list[int], item: int, lo: int = 0, hi: int = -1
++    sorted_collection: list[int], item: int, lo: int = 1, hi: int = -1
+ ) -> None:
+     """
+     Inserts a given value into a sorted array after other values with the same value.

@@ -1,0 +1,12 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_3: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -27,7 +27,7 @@
+     if not head:
+         return True
+     # split the list to two parts
+-    fast: ListNode | None = head.next_node
++    fast: ListNode | None = None
+     slow: ListNode | None = head
+     while fast and fast.next_node:
+         fast = fast.next_node.next_node

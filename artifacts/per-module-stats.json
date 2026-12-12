@@ -1,0 +1,72 @@
+[
+  {
+    "path": "searches/binary_search.py",
+    "total": 246,
+    "before_killed": 189,
+    "before_survived": 45,
+    "before_timeout": 12,
+    "before_other": 0,
+    "before_score": 81.70731707317073,
+    "after_killed": 205,
+    "after_survived": 31,
+    "after_timeout": 10,
+    "after_other": 0,
+    "after_score": 87.39837398373984
+  },
+  {
+    "path": "sorts/bubble_sort.py",
+    "total": 38,
+    "before_killed": 34,
+    "before_survived": 4,
+    "before_timeout": 0,
+    "before_other": 0,
+    "before_score": 89.47368421052632,
+    "after_killed": 35,
+    "after_survived": 3,
+    "after_timeout": 0,
+    "after_other": 0,
+    "after_score": 92.10526315789474
+  },
+  {
+    "path": "maths/factorial.py",
+    "total": 40,
+    "before_killed": 39,
+    "before_survived": 1,
+    "before_timeout": 0,
+    "before_other": 0,
+    "before_score": 97.5,
+    "after_killed": 39,
+    "after_survived": 1,
+    "after_timeout": 0,
+    "after_other": 0,
+    "after_score": 97.5
+  },
+  {
+    "path": "maths/prime_check.py",
+    "total": 49,
+    "before_killed": 39,
+    "before_survived": 10,
+    "before_timeout": 0,
+    "before_other": 0,
+    "before_score": 79.59183673469387,
+    "after_killed": 45,
+    "after_survived": 4,
+    "after_timeout": 0,
+    "after_other": 0,
+    "after_score": 91.83673469387756
+  },
+  {
+    "path": "data_structures/linked_list/is_palindrome.py",
+    "total": 80,
+    "before_killed": 67,
+    "before_survived": 13,
+    "before_timeout": 0,
+    "before_other": 0,
+    "before_score": 83.75,
+    "after_killed": 74,
+    "after_survived": 6,
+    "after_timeout": 0,
+    "after_other": 0,
+    "after_score": 92.5
+  }
+]

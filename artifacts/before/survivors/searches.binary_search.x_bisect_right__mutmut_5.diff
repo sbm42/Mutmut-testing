@@ -1,0 +1,12 @@
+# searches.binary_search.x_bisect_right__mutmut_5: timeout
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -35,7 +35,7 @@
+     if hi < 0:
+         hi = len(sorted_collection)
+ 
+-    while lo < hi:
++    while lo <= hi:
+         mid = lo + (hi - lo) // 2
+         if sorted_collection[mid] <= item:
+             lo = mid + 1

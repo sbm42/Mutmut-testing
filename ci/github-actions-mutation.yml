@@ -1,0 +1,38 @@
+name: Mutation testing
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  mutation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install showcase tools
+        run: pip install -r requirements-demo.txt
+
+      - name: Run mutation testing
+        working-directory: TheAlgorithms-Python
+        run: |
+          mkdir -p ../artifacts
+          mutmut run --max-children 4
+          mutmut export-cicd-stats
+          mutmut badge --output ../artifacts/mutation-badge.json
+
+      - name: Enforce mutation score
+        run: python ci/check_mutation_score.py --min-score 85
+
+      - name: Upload mutation results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mutation-results
+          path: |
+            TheAlgorithms-Python/mutants/mutmut-cicd-stats.json
+            artifacts/mutation-badge.json

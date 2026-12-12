@@ -1,0 +1,12 @@
+# searches.binary_search.x_exponential_search__mutmut_12: timeout
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -26,7 +26,7 @@
+         raise ValueError("sorted_collection must be sorted in ascending order")
+     bound = 1
+     while bound < len(sorted_collection) and sorted_collection[bound] < item:
+-        bound *= 2
++        bound = 2
+     left = bound // 2
+     right = min(bound, len(sorted_collection) - 1)
+     last_result = binary_search_by_recursion(

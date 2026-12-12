@@ -1,0 +1,166 @@
+### data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_11 [survived]
+-        slow.next_node = None  # Don't forget here! But forget still works!
++        slow.next_node = ""  # Don't forget here! But forget still works!
+### data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_12 [survived]
+-    node: ListNode | None = None
++    node: ListNode | None = ""
+### data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_9 [survived]
+-        slow = slow.next_node if slow else None
++        slow = slow.next_node if (slow) or True else None
+### data_structures.linked_list.is_palindrome.x_is_palindrome_stack__mutmut_11 [survived]
+-        slow = slow.next_node if slow else None
++        slow = slow.next_node if (slow) or True else None
+### data_structures.linked_list.is_palindrome.x_is_palindrome_stack__mutmut_6 [survived]
+-    fast: ListNode | None = head
++    fast: ListNode | None = None
+### data_structures.linked_list.is_palindrome.x_is_palindrome_stack__mutmut_8 [survived]
+-        fast = fast.next_node.next_node
++        fast = None
+### maths.factorial.x_factorial__mutmut_17 [survived]
+-    for i in range(1, number + 1):
++    for i in range(2, number + 1):
+### maths.prime_check.x_is_prime__mutmut_16 [survived]
+-    elif number < 2 or number % 2 == 0 or number % 3 == 0:
++    elif number <= 2 or number % 2 == 0 or number % 3 == 0:
+### maths.prime_check.x_is_prime__mutmut_17 [survived]
+-    elif number < 2 or number % 2 == 0 or number % 3 == 0:
++    elif number < 3 or number % 2 == 0 or number % 3 == 0:
+### maths.prime_check.x_is_prime__mutmut_32 [survived]
+-    for i in range(5, int(math.sqrt(number) + 1), 6):
++    for i in range(5, int(math.sqrt(number) + 1), ):
+### maths.prime_check.x_is_prime__mutmut_37 [survived]
+-    for i in range(5, int(math.sqrt(number) + 1), 6):
++    for i in range(5, int(math.sqrt(number) + 2), 6):
+### searches.binary_search.x_binary_search_by_recursion__mutmut_10 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError(None)
+### searches.binary_search.x_binary_search_by_recursion__mutmut_11 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("XXsorted_collection must be sorted in ascending orderXX")
+### searches.binary_search.x_binary_search_by_recursion__mutmut_12 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("SORTED_COLLECTION MUST BE SORTED IN ASCENDING ORDER")
+### searches.binary_search.x_binary_search_by_recursion__mutmut_20 [survived]
+-        midpoint = left_idx + (right_idx - left_idx) // 2
++        midpoint = left_idx + (right_idx - left_idx) // 3
+### searches.binary_search.x_binary_search_by_recursion__mutmut_35 [survived]
+-        elif item < current_item:
++        elif item <= current_item:
+### searches.binary_search.x_binary_search__mutmut_20 [survived]
+-        midpoint = left + (right - left) // 2
++        midpoint = left + (right - left) // 3
+### searches.binary_search.x_binary_search__mutmut_25 [timeout]
+-            right = midpoint - 1  # Look for more occurrences on the left
++            right = midpoint + 1  # Look for more occurrences on the left
+### searches.binary_search.x_binary_search__mutmut_27 [survived]
+-        elif item < current_item:
++        elif item <= current_item:
+### searches.binary_search.x_binary_search__mutmut_29 [timeout]
+-            right = midpoint - 1
++            right = midpoint + 1
+### searches.binary_search.x_binary_search__mutmut_32 [timeout]
+-            left = midpoint + 1
++            left = midpoint - 1
+### searches.binary_search.x_binary_search__mutmut_4 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError(None)
+### searches.binary_search.x_binary_search__mutmut_5 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("XXsorted_collection must be sorted in ascending orderXX")
+### searches.binary_search.x_binary_search__mutmut_6 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("SORTED_COLLECTION MUST BE SORTED IN ASCENDING ORDER")
+### searches.binary_search.x_binary_search_std_lib__mutmut_4 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError(None)
+### searches.binary_search.x_binary_search_std_lib__mutmut_5 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("XXsorted_collection must be sorted in ascending orderXX")
+### searches.binary_search.x_binary_search_std_lib__mutmut_6 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("SORTED_COLLECTION MUST BE SORTED IN ASCENDING ORDER")
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_10 [timeout]
+-        while left < right:
++        while left <= right:
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_15 [survived]
+-            midpoint = left + (right - left) // 2
++            midpoint = left + (right - left) // 3
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_19 [timeout]
+-                left = midpoint + 1
++                left = midpoint - 1
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_23 [survived]
+-        left = 0
++        left = 1
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_25 [timeout]
+-        while left < right:
++        while left <= right:
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_30 [survived]
+-            midpoint = left + (right - left) // 2
++            midpoint = left + (right - left) // 3
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_34 [timeout]
+-                left = midpoint + 1
++                left = midpoint - 1
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_4 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError(None)
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_5 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("XXsorted_collection must be sorted in ascending orderXX")
+### searches.binary_search.x_binary_search_with_duplicates__mutmut_6 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("SORTED_COLLECTION MUST BE SORTED IN ASCENDING ORDER")
+### searches.binary_search.x_bisect_left__mutmut_10 [survived]
+-        mid = lo + (hi - lo) // 2
++        mid = lo + (hi - lo) // 3
+### searches.binary_search.x_bisect_left__mutmut_13 [timeout]
+-            lo = mid + 1
++            lo = mid - 1
+### searches.binary_search.x_bisect_right__mutmut_10 [survived]
+-        mid = lo + (hi - lo) // 2
++        mid = lo + (hi - lo) // 3
+### searches.binary_search.x_bisect_right__mutmut_13 [timeout]
+-            lo = mid + 1
++            lo = mid - 1
+### searches.binary_search.x_exponential_search__mutmut_11 [survived]
+-    while bound < len(sorted_collection) and sorted_collection[bound] < item:
++    while bound < len(sorted_collection) and sorted_collection[bound] <= item:
+### searches.binary_search.x_exponential_search__mutmut_12 [timeout]
+-        bound *= 2
++        bound = 2
+### searches.binary_search.x_exponential_search__mutmut_14 [survived]
+-        bound *= 2
++        bound *= 3
+### searches.binary_search.x_exponential_search__mutmut_17 [survived]
+-    left = bound // 2
++    left = bound // 3
+### searches.binary_search.x_exponential_search__mutmut_32 [survived]
+-        sorted_collection=sorted_collection, item=item, left=left, right=right
++        sorted_collection=sorted_collection, item=item, right=right
+### searches.binary_search.x_exponential_search__mutmut_33 [survived]
+-        sorted_collection=sorted_collection, item=item, left=left, right=right
+-    )
++        sorted_collection=sorted_collection, item=item, left=left, )
+### searches.binary_search.x_exponential_search__mutmut_35 [survived]
+-        return -1
++        return +1
+### searches.binary_search.x_exponential_search__mutmut_36 [survived]
+-        return -1
++        return -2
+### searches.binary_search.x_exponential_search__mutmut_4 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError(None)
+### searches.binary_search.x_exponential_search__mutmut_5 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("XXsorted_collection must be sorted in ascending orderXX")
+### searches.binary_search.x_exponential_search__mutmut_6 [survived]
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("SORTED_COLLECTION MUST BE SORTED IN ASCENDING ORDER")
+### sorts.bubble_sort.x_bubble_sort_iterative__mutmut_4 [survived]
+-        swapped = False
++        swapped = None
+### sorts.bubble_sort.x_bubble_sort_iterative__mutmut_5 [survived]
+-        swapped = False
++        swapped = True
+### sorts.bubble_sort.x_bubble_sort_recursive__mutmut_2 [survived]
+-    swapped = False
++    swapped = None

@@ -1,0 +1,12 @@
+# searches.binary_search.x_exponential_search__mutmut_5: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -23,7 +23,7 @@
+     -1
+     """
+     if list(sorted_collection) != sorted(sorted_collection):
+-        raise ValueError("sorted_collection must be sorted in ascending order")
++        raise ValueError("XXsorted_collection must be sorted in ascending orderXX")
+     bound = 1
+     while bound < len(sorted_collection) and sorted_collection[bound] < item:
+         bound *= 2

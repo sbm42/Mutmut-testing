@@ -1,0 +1,12 @@
+# searches.binary_search.x_bisect_right__mutmut_3: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -32,7 +32,7 @@
+     >>> bisect_right([1, 2, 2, 2, 4], 2)
+     4
+     """
+-    if hi < 0:
++    if hi < 1:
+         hi = len(sorted_collection)
+ 
+     while lo < hi:

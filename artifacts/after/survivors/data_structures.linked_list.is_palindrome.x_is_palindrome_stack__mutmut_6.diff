@@ -1,0 +1,12 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome_stack__mutmut_6: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -29,7 +29,7 @@
+ 
+     # 1. Get the midpoint (slow)
+     slow: ListNode | None = head
+-    fast: ListNode | None = head
++    fast: ListNode | None = None
+     while fast and fast.next_node:
+         fast = fast.next_node.next_node
+         slow = slow.next_node if slow else None

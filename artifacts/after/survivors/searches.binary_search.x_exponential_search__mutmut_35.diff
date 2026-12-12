@@ -1,0 +1,10 @@
+# searches.binary_search.x_exponential_search__mutmut_35: survived
+--- searches/binary_search.py
++++ searches/binary_search.py
+@@ -33,5 +33,5 @@
+         sorted_collection=sorted_collection, item=item, left=left, right=right
+     )
+     if last_result is None:
+-        return -1
++        return +1
+     return last_result

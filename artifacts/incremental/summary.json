@@ -1,0 +1,8 @@
+{
+  "cached_run_seconds": 2.49,
+  "clean_run_seconds_approx": 20,
+  "mutants": 453,
+  "new_tests_after_change": 7,
+  "retested_mutants_after_test_change": 286,
+  "note": "A second mutmut run reuses cached verdicts; a test-file change re-tests only affected mutants."
+}

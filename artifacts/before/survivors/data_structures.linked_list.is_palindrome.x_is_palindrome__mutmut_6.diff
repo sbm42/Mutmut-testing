@@ -1,0 +1,12 @@
+# data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_6: survived
+--- data_structures/linked_list/is_palindrome.py
++++ data_structures/linked_list/is_palindrome.py
+@@ -30,7 +30,7 @@
+     fast: ListNode | None = head.next_node
+     slow: ListNode | None = head
+     while fast and fast.next_node:
+-        fast = fast.next_node.next_node
++        fast = None
+         slow = slow.next_node if slow else None
+     if slow:
+         # slow will always be defined,

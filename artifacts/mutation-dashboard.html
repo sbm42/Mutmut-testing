@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mutation Testing Dashboard — mutmut × TheAlgorithms/Python</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+         background: #f4f6f8; color: #17202a; line-height: 1.45; }
+  header { background: #102a43; color: #fff; padding: 2rem 1.5rem; }
+  header h1 { margin: 0 0 .35rem; font-size: clamp(1.5rem, 3vw, 2.3rem); }
+  header p { margin: 0; color: #bcccdc; }
+  main { max-width: 1180px; margin: 0 auto; padding: 1.5rem; }
+  h2 { margin-top: 2rem; border-bottom: 2px solid #d9e2ec; padding-bottom: .4rem; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: .8rem; }
+  .card { background: #fff; border: 1px solid #d9e2ec; border-radius: .6rem; padding: 1rem; }
+  .card .label { font-size: .78rem; color: #627d98; text-transform: uppercase; letter-spacing: .04em; }
+  .card .value { font-size: 1.7rem; font-weight: 700; margin-top: .2rem; }
+  .card.good .value { color: #2f9e63; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #d9e2ec; }
+  th, td { padding: .55rem .7rem; border-bottom: 1px solid #e6edf3; text-align: left; vertical-align: middle; }
+  th { background: #eef2f6; font-size: .8rem; text-transform: uppercase; letter-spacing: .03em; color: #486581; }
+  tr:last-child td { border-bottom: 0; }
+  td.num { white-space: nowrap; }
+  .bar { display: inline-block; width: 110px; height: .55rem; background: #e6edf3;
+          border-radius: 999px; overflow: hidden; vertical-align: middle; margin-right: .45rem; }
+  .bar span { display: block; height: 100%; }
+  .muted { color: #627d98; }
+  .note { background: #fff; border-left: 4px solid #2f9e63; padding: .8rem 1rem; }
+  ol, ul { padding-left: 1.3rem; }
+  footer { max-width: 1180px; margin: 0 auto; padding: 1rem 1.5rem 2rem; color: #627d98; font-size: .85rem; }
+  @media (max-width: 760px) {
+    .bar { width: 70px; }
+    th, td { font-size: .82rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mutation Testing Dashboard</h1>
+  <p>mutmut 3.10 · TheAlgorithms/Python · five selected modules · 453 mutants</p>
+</header>
+<main>
+<section class="cards">
+  <div class="card"><div class="label">Before</div><div class="value">83.9%</div></div>
+  <div class="card good"><div class="label">After</div><div class="value">90.1%</div></div>
+  <div class="card"><div class="label">Mutants</div><div class="value">453</div></div>
+  <div class="card"><div class="label">Killed</div><div class="value">396</div></div>
+  <div class="card"><div class="label">Survived</div><div class="value">45</div></div>
+  <div class="card"><div class="label">Timeouts</div><div class="value">12</div></div>
+  <div class="card"><div class="label">Line coverage</div><div class="value">84%</div></div>
+  <div class="card"><div class="label">Tests passing</div><div class="value">493</div></div>
+</section>
+
+<h2>Module results</h2>
+<table>
+<thead><tr><th>Module</th><th>Mutants</th><th>Before K / S / T</th><th>Before score</th><th>After K / S / T</th><th>After score</th></tr></thead>
+<tbody>
+<tr><td><code>searches/binary_search.py</code></td><td class="num">246</td><td class="num">189 / 45 / 12</td><td class="num"><div class="bar"><span style="width: 81.7%; background: #d98b2b;"></span></div><span>81.7%</span></td><td class="num">205 / 31 / 10</td><td class="num"><div class="bar"><span style="width: 87.4%; background: #d98b2b;"></span></div><span>87.4%</span></td></tr><tr><td><code>sorts/bubble_sort.py</code></td><td class="num">38</td><td class="num">34 / 4 / 0</td><td class="num"><div class="bar"><span style="width: 89.5%; background: #d98b2b;"></span></div><span>89.5%</span></td><td class="num">35 / 3 / 0</td><td class="num"><div class="bar"><span style="width: 92.1%; background: #2f9e63;"></span></div><span>92.1%</span></td></tr><tr><td><code>maths/factorial.py</code></td><td class="num">40</td><td class="num">39 / 1 / 0</td><td class="num"><div class="bar"><span style="width: 97.5%; background: #2f9e63;"></span></div><span>97.5%</span></td><td class="num">39 / 1 / 0</td><td class="num"><div class="bar"><span style="width: 97.5%; background: #2f9e63;"></span></div><span>97.5%</span></td></tr><tr><td><code>maths/prime_check.py</code></td><td class="num">49</td><td class="num">39 / 10 / 0</td><td class="num"><div class="bar"><span style="width: 79.6%; background: #d64545;"></span></div><span>79.6%</span></td><td class="num">45 / 4 / 0</td><td class="num"><div class="bar"><span style="width: 91.8%; background: #2f9e63;"></span></div><span>91.8%</span></td></tr><tr><td><code>data_structures/linked_list/is_palindrome.py</code></td><td class="num">80</td><td class="num">67 / 13 / 0</td><td class="num"><div class="bar"><span style="width: 83.8%; background: #d98b2b;"></span></div><span>83.8%</span></td><td class="num">74 / 6 / 0</td><td class="num"><div class="bar"><span style="width: 92.5%; background: #2f9e63;"></span></div><span>92.5%</span></td></tr>
+</tbody>
+</table>
+<p class="muted">K / S / T = killed / survived / timeout. Score = (killed + timeout) / (total - skipped).</p>
+
+<h2>Function hotspots</h2>
+<p class="muted">Functions with the most surviving mutants after the regression tests. A number here is not automatically a bug; inspect the diff and classify equivalent / performance-only / real gap.</p>
+<table>
+<thead><tr><th>Function</th><th>Mutants</th><th>Killed</th><th>Survived</th><th>Timeout</th><th>Score</th></tr></thead>
+<tbody>
+<tr><td><code>searches/binary_search.py::exponential_search</code></td><td class="num">36</td><td class="num">25</td><td class="num">10</td><td class="num">1</td><td class="num"><div class="bar"><span style="width: 72.2%; background: #d64545;"></span></div><span>72.2%</span></td></tr><tr><td><code>searches/binary_search.py::binary_search_with_duplicates</code></td><td class="num">54</td><td class="num">44</td><td class="num">6</td><td class="num">4</td><td class="num"><div class="bar"><span style="width: 88.9%; background: #d98b2b;"></span></div><span>88.9%</span></td></tr><tr><td><code>searches/binary_search.py::binary_search_by_recursion</code></td><td class="num">51</td><td class="num">46</td><td class="num">5</td><td class="num">0</td><td class="num"><div class="bar"><span style="width: 90.2%; background: #2f9e63;"></span></div><span>90.2%</span></td></tr><tr><td><code>searches/binary_search.py::binary_search</code></td><td class="num">33</td><td class="num">25</td><td class="num">5</td><td class="num">3</td><td class="num"><div class="bar"><span style="width: 84.8%; background: #d98b2b;"></span></div><span>84.8%</span></td></tr><tr><td><code>maths/prime_check.py::is_prime</code></td><td class="num">49</td><td class="num">45</td><td class="num">4</td><td class="num">0</td><td class="num"><div class="bar"><span style="width: 91.8%; background: #2f9e63;"></span></div><span>91.8%</span></td></tr><tr><td><code>data_structures/linked_list/is_palindrome.py::is_palindrome</code></td><td class="num">22</td><td class="num">19</td><td class="num">3</td><td class="num">0</td><td class="num"><div class="bar"><span style="width: 86.4%; background: #d98b2b;"></span></div><span>86.4%</span></td></tr><tr><td><code>data_structures/linked_list/is_palindrome.py::is_palindrome_stack</code></td><td class="num">20</td><td class="num">17</td><td class="num">3</td><td class="num">0</td><td class="num"><div class="bar"><span style="width: 85.0%; background: #d98b2b;"></span></div><span>85.0%</span></td></tr><tr><td><code>searches/binary_search.py::binary_search_std_lib</code></td><td class="num">16</td><td class="num">13</td><td class="num">3</td><td class="num">0</td><td class="num"><div class="bar"><span style="width: 81.2%; background: #d98b2b;"></span></div><span>81.2%</span></td></tr><tr><td><code>sorts/bubble_sort.py::bubble_sort_iterative</code></td><td class="num">18</td><td class="num">16</td><td class="num">2</td><td class="num">0</td><td class="num"><div class="bar"><span style="width: 88.9%; background: #d98b2b;"></span></div><span>88.9%</span></td></tr><tr><td><code>maths/factorial.py::factorial</code></td><td class="num">21</td><td class="num">20</td><td class="num">1</td><td class="num">0</td><td class="num"><div class="bar"><span style="width: 95.2%; background: #2f9e63;"></span></div><span>95.2%</span></td></tr>
+</tbody>
+</table>
+
+<h2>Surviving mutant categories (45)</h2>
+<table>
+<thead><tr><th>Category</th><th>Count</th><th>Interpretation</th></tr></thead>
+<tbody>
+<tr><td>Error-message-only changes</td><td class="num">15</td><td>ValueError text changes; exception type and control flow stay the same.</td></tr><tr><td>Midpoint //2 -&gt; //3</td><td class="num">6</td><td>Binary search still converges; behaviour-preserving split change.</td></tr><tr><td>Leftmost comparison &lt; -&gt; &lt;=</td><td class="num">2</td><td>No observable change for the tested leftmost-search contract.</td></tr><tr><td>upper_bound starts at 1</td><td class="num">1</td><td>The public result is still decided by the lower-bound result.</td></tr><tr><td>prime_check equivalent branches/range</td><td class="num">4</td><td>&lt;=2, &lt;3, omitted range step, and a wider stop preserve correctness.</td></tr><tr><td>factorial loop starts at 2</td><td class="num">1</td><td>Multiplying by 1 is a no-op; equivalent.</td></tr><tr><td>Bubble-sort bookkeeping</td><td class="num">3</td><td>swapped=None is falsy; swapped=True only disables the early exit.</td></tr><tr><td>is_palindrome pointer/type variants</td><td class="num">6</td><td>Brute force over lists of length 0..7 over {1,2,3} found no behavioural change.</td></tr><tr><td>exponential_search equivalence/performance</td><td class="num">7</td><td>Brute force over sorted subsets of 0..7 and items -1..9 found no mismatch.</td></tr>
+</tbody>
+</table>
+
+<h2>Newly killed by the seven regression tests (30)</h2>
+<div class="note">The new tests in <code>tests/test_mutation_gaps.py</code> moved 28 former survivors
+and 2 former timeouts to killed. Overall score: 83.9% → 90.1%.</div>
+<ol>
+<li><code>data_structures.linked_list.is_palindrome.x_is_palindrome_dict__mutmut_34</code></li>
+<li><code>data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_14</code></li>
+<li><code>data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_20</code></li>
+<li><code>data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_21</code></li>
+<li><code>data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_3</code></li>
+<li><code>data_structures.linked_list.is_palindrome.x_is_palindrome__mutmut_6</code></li>
+<li><code>data_structures.linked_list.is_palindrome.x_is_palindrome_stack__mutmut_19</code></li>
+<li><code>maths.prime_check.x_is_prime__mutmut_35</code></li>
+<li><code>maths.prime_check.x_is_prime__mutmut_40</code></li>
+<li><code>maths.prime_check.x_is_prime__mutmut_42</code></li>
+<li><code>maths.prime_check.x_is_prime__mutmut_43</code></li>
+<li><code>maths.prime_check.x_is_prime__mutmut_44</code></li>
+<li><code>maths.prime_check.x_is_prime__mutmut_45</code></li>
+<li><code>searches.binary_search.x_binary_search_by_recursion__mutmut_1</code></li>
+<li><code>searches.binary_search.x_binary_search_by_recursion__mutmut_2</code></li>
+<li><code>searches.binary_search.x_binary_search_by_recursion__mutmut_3</code></li>
+<li><code>searches.binary_search.x_binary_search_by_recursion__mutmut_4</code></li>
+<li><code>searches.binary_search.x_binary_search_by_recursion__mutmut_5</code></li>
+<li><code>searches.binary_search.x_binary_search_by_recursion__mutmut_6</code></li>
+<li><code>searches.binary_search.x_bisect_left__mutmut_2</code></li>
+<li><code>searches.binary_search.x_bisect_left__mutmut_3</code></li>
+<li><code>searches.binary_search.x_bisect_left__mutmut_5</code></li>
+<li><code>searches.binary_search.x_bisect_right__mutmut_2</code></li>
+<li><code>searches.binary_search.x_bisect_right__mutmut_3</code></li>
+<li><code>searches.binary_search.x_bisect_right__mutmut_5</code></li>
+<li><code>searches.binary_search.x_exponential_search__mutmut_10</code></li>
+<li><code>searches.binary_search.x_exponential_search__mutmut_23</code></li>
+<li><code>searches.binary_search.x_insort_left__mutmut_1</code></li>
+<li><code>searches.binary_search.x_insort_right__mutmut_1</code></li>
+<li><code>sorts.bubble_sort.x_bubble_sort_iterative__mutmut_9</code></li>
+</ol>
+
+<h2>How to read this dashboard</h2>
+<ul>
+  <li><strong>Killed</strong> means the test suite failed on that mutant. That is good.</li>
+  <li><strong>Survived</strong> means the tests stayed green. It is a prompt to inspect, not an automatic bug.</li>
+  <li><strong>Timeout</strong> means the mutant did not terminate; mutmut stopped it and counts it as killed in the badge formula.</li>
+  <li><strong>Equivalent mutants</strong> cannot change observable behaviour and should not be chased to 100%.</li>
+  <li><strong>Coverage</strong> says which lines ran; <strong>mutation score</strong> says whether the assertions would notice a change.</li>
+</ul>
+</main>
+<footer>
+Generated from <code>artifacts/before/</code>, <code>artifacts/after/</code>,
+<code>artifacts/per-module-stats.json</code>, <code>artifacts/function-stats.json</code>, and
+<code>artifacts/survivor-categories.json</code>. Open this file directly in a browser; it has no external dependencies.
+</footer>
+</body>
+</html>
